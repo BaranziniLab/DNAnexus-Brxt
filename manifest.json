@@ -1,12 +1,12 @@
 {
   "name": "dnanexusagent",
   "display_name": "DNAnexusAgent",
-  "description": "MCP access to DNAnexus project, file, app, workflow, and job metadata with guarded API calls for cloud bioinformatics runs.",
-  "version": "0.1.0",
+  "description": "Read DNAnexus projects, files, apps, workflows and job metadata, and make writes that Biorouter asks you to approve. Your token goes only to api.dnanexus.com.",
+  "version": "0.2.0",
   "entry_point": "dnanexusagent",
   "repository": "https://github.com/BaranziniLab/DNAnexusAgent",
   "license": "Apache-2.0",
-  "tools_count": 4,
+  "tools_count": 3,
   "env_vars": [
     {
       "key": "DNANEXUS_API_TOKEN",
@@ -14,14 +14,6 @@
       "auto_propagate": false,
       "description": "DNAnexus API token",
       "secret": true
-    },
-    {
-      "key": "DNANEXUS_API_SERVER",
-      "required": false,
-      "auto_propagate": true,
-      "default": "https://api.dnanexus.com",
-      "description": "DNAnexus API server",
-      "secret": false
     },
     {
       "key": "DNANEXUS_LOG_LEVEL",
@@ -35,7 +27,7 @@
   "skills": [
     {
       "name": "dnanexus-cloud-analysis",
-      "description": "Use DNAnexusAgent for DNAnexus platform-aware scientific workflow inspection and guarded API access."
+      "description": "How to call DNAnexusAgent's tools to read DNAnexus projects, files and jobs."
     }
   ]
 }

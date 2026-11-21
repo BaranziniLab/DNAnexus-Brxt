@@ -1,0 +1,89 @@
+{
+  "kit_spec": 1,
+  "service": "dnanexus",
+  "service_title": "DNAnexus",
+  "kind": "adapter",
+  "log_level_env": "DNANEXUS_LOG_LEVEL",
+  "instructions": "Every DNAnexus API call is a POST with a JSON body. dnanexus_get sends a POST only on the routes that read (find, describe, listFolder, getDetails); anything that changes data goes through dnanexus_write, which Biorouter asks the person to approve.",
+  "targets": [
+    {
+      "name": "api",
+      "title": "DNAnexus API (api.dnanexus.com)",
+      "base_url": "https://api.dnanexus.com",
+      "credential": {
+        "env": "DNANEXUS_API_TOKEN",
+        "scheme": "bearer"
+      },
+      "get_routes": [],
+      "read_post_routes": [
+        "/system/find*",
+        "/system/describe*",
+        "/system/resolveDataObjects",
+        "/system/whoami",
+        "/*/describe",
+        "/*/*/describe",
+        "/*/listFolder",
+        "/*/getDetails",
+        "/*/listProjects"
+      ],
+      "write_routes": [
+        {
+          "method": "POST",
+          "path": "/project-new"
+        },
+        {
+          "method": "POST",
+          "path": "/*/newFolder"
+        },
+        {
+          "method": "POST",
+          "path": "/*/move"
+        },
+        {
+          "method": "POST",
+          "path": "/*/clone"
+        },
+        {
+          "method": "POST",
+          "path": "/*/rename"
+        },
+        {
+          "method": "POST",
+          "path": "/*/addTags"
+        },
+        {
+          "method": "POST",
+          "path": "/*/removeTags"
+        },
+        {
+          "method": "POST",
+          "path": "/*/setProperties"
+        },
+        {
+          "method": "POST",
+          "path": "/*/setDetails"
+        },
+        {
+          "method": "POST",
+          "path": "/*/run"
+        },
+        {
+          "method": "POST",
+          "path": "/*/*/run"
+        },
+        {
+          "method": "POST",
+          "path": "/*/terminate"
+        }
+      ],
+      "documentation": "https://documentation.dnanexus.com/developer/api",
+      "examples": [
+        "/system/findProjects",
+        "/project-xxxx/describe",
+        "/project-xxxx/listFolder"
+      ]
+    }
+  ],
+  "id": "dnanexusagent",
+  "display_name": "DNAnexusAgent"
+}
