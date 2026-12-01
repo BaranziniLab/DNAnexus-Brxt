@@ -2,7 +2,7 @@
   "name": "dnanexusagent",
   "display_name": "DNAnexusAgent",
   "description": "Read DNAnexus projects, files, apps, workflows and job metadata, and make writes that Biorouter asks you to approve. Your token goes only to api.dnanexus.com.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "entry_point": "dnanexusagent",
   "repository": "https://github.com/BaranziniLab/DNAnexusAgent",
   "license": "Apache-2.0",
@@ -29,5 +29,10 @@
       "name": "dnanexus-cloud-analysis",
       "description": "How to call DNAnexusAgent's tools to read DNAnexus projects, files and jobs."
     }
-  ]
+  ],
+  "credits": {
+    "origin": "in-house",
+    "line": "Made by the Baranzini Lab (Wanjun Gu, UCSF).",
+    "curated_by": "Curated and organized by Wanjun Gu, Baranzini Lab, UCSF."
+  }
 }
