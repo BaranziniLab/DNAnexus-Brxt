@@ -2,9 +2,9 @@
   "name": "dnanexusagent",
   "display_name": "DNAnexusAgent",
   "description": "Read DNAnexus projects, files, apps, workflows and job metadata, and make writes that Biorouter asks you to approve. Your token goes only to api.dnanexus.com.",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "entry_point": "dnanexusagent",
-  "repository": "https://github.com/BaranziniLab/DNAnexusAgent",
+  "repository": "https://github.com/BaranziniLab/biorouter-dnanexus",
   "license": "Apache-2.0",
   "tools_count": 3,
   "env_vars": [
