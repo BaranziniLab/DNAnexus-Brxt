@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "dnanexusagent"
-version = "0.2.0"
+version = "0.2.1"
 description = "Read DNAnexus projects, files, apps, workflows and job metadata, and make writes that Biorouter asks you to approve. Your token goes only to api.dnanexus.com."
 readme = "README.md"
 license = {text = "Apache-2.0"}
