@@ -1,8 +1,10 @@
-# DNAnexusAgent
+# DNAnexus
+
+A Biorouter extension for DNAnexus.
 
 Read DNAnexus projects, files, apps, workflows and job metadata, and make writes that Biorouter asks you to approve. Your token goes only to api.dnanexus.com.
 
-Current version: **0.2.1**
+Current version: **0.2.2**
 
 This is a Biorouter extension (a `.brxt` bundle) built on the BRXT adapter kit
 1.1.0. Install it from BAAM in Biorouter, or from a file:
