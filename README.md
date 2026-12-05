@@ -19,6 +19,10 @@ biorouter extension install dist/dnanexusagent.brxt
 - `dnanexus_get`: reads from a target. It sends `GET`, or `POST` on routes declared as reads, and is marked read only, so Biorouter's Smart approval runs it without asking.
 - `dnanexus_write`: changes data on a declared write route. It is marked destructive, so Biorouter asks you before every call.
 
+DNAnexus tool results become part of the Biorouter chat and can be included in
+the context sent to the model used for that chat. Follow your project's data
+access agreement when choosing what data to request and which model to use.
+
 ## Targets
 
 | Target | Base URL | Credential | Reads | Writes |
